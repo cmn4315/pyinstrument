@@ -49,3 +49,6 @@ jobs:
     - name: Test with pytest
       run: |
         pytest && pytest --only-ipython-magic
+
+    - name: Run profiler spike test
+      run: python metrics/spike_test.py
