@@ -74,8 +74,6 @@ def measure(depth: int, profile: bool) -> float:
 def main() -> None:
     results = []
     for depth in RECURSION_DEPTHS:
-        workload(depth)
-
         baseline_times: List[float] = []
         profiled_times: List[float] = []
 
